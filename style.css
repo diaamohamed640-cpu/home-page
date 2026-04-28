@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #ecdd0a;
+  color: rgb(137, 73, 5);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.right {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.right a {
+  color: white;
+  text-decoration: none;
+}
+
+.right button {
+  background-color: rgb(4, 4, 17);
+  color: hwb(0 70% 15% / 0.775);
+  border: none;
+  padding: 5px 10px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 40px;
+  position: relative;
+}
+
+.text {
+  width: 50%;
+}
+
+.text h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.text p {
+  margin-bottom: 20px;
+}
+
+.text button {
+  background-color: gray;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+}
+
+.img {
+  width: 40%;
+}
+
+.img img {
+  width: 100%;
+}
+
+.social {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.social a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: rgba(0, 234, 203, 0.1);
+  color: white;
+  font-size: 20px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.social a:hover {
+  transform: scale(1.2);
+  background-color: white;
+}
+
+.social a .fa-facebook-f { color: #1877F2; }
+.social a .fa-instagram { color: #E1306C; }
+.social a .fa-twitter { color: #1DA1F2; }
+.social a .fa-youtube { color: #FF0000; }
